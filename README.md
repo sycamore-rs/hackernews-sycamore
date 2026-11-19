@@ -1,3 +1,5 @@
+> **Archived**: This example now lives here: https://github.com/sycamore-rs/sycamore/tree/main/examples/hackernews
+
 # hackernews-sycamore
 
 This is a simple Hacker News SPA built using [Sycamore](https://sycamore-rs.netlify.app) in approx.
